@@ -1,0 +1,37 @@
+#YouTube Block List (Pi-hole)
+
+#This blocks YouTube domains
+
+0.0.0.0 youtube.com
+0.0.0.0 www.youtube.com
+0.0.0.0 m.youtube.com
+0.0.0.0 music.youtube.com
+0.0.0.0 gaming.youtube.com
+0.0.0.0 youtube-nocookie.com
+0.0.0.0 www.youtube-nocookie.com
+
+0.0.0.0 youtu.be
+0.0.0.0 www.youtu.be
+
+0.0.0.0 youtube.co.uk
+0.0.0.0 www.youtube.co.uk
+
+0.0.0.0 youtube.googleapis.com
+0.0.0.0 youtubei.googleapis.com
+
+0.0.0.0 ytimg.com
+0.0.0.0 www.ytimg.com
+0.0.0.0 i.ytimg.com
+0.0.0.0 s.ytimg.com
+
+0.0.0.0 googlevideo.com
+0.0.0.0 www.googlevideo.com
+
+0.0.0.0 ggpht.com
+0.0.0.0 www.ggpht.com
+
+0.0.0.0 gstatic.com
+0.0.0.0 www.gstatic.com
+
+0.0.0.0 googleusercontent.com
+0.0.0.0 www.googleusercontent.com
